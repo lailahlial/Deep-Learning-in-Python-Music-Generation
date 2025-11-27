@@ -1,0 +1,33 @@
+# MAESTRO Dataset (large files)
+maestro/
+data/maestro/
+*.mid
+*.midi
+
+# Processed data files
+data/maestro_notes.pkl
+data/*.pkl
+
+# Model files (usually large)
+models/
+*.h5
+*.hdf5
+*.model
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
